@@ -8,7 +8,7 @@ The category (?cat=) attached to the URL designates what leaderboard, so bot kil
 The key (by=) designates what key: this can be: pilot, clan, or ship.  
 Example URL: `https://drednot.io/leaderboard/?cat=boss_shield&by=pilot`; This URL fetches the pilot stats for the shield master leaderboard.
 ###### Categories
-- shield_boss
+- boss_shield
 - boss_coward
 - boss_lazer
 - bots
