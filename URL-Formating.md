@@ -18,3 +18,19 @@ Example URL: `https://drednot.io/leaderboard/?cat=boss_shield&by=pilot`; This UR
 - pilot
 - clan
 - ship
+
+## Archive Format
+Archive URL Layout: https://pub.drednot.io/<SERVER>/<SEASON>_<CATEGORY>_<KEY>.<PAGE>.html
+
+###### Categories
+- boss_shield
+- boss_coward
+- boss_lazer
+- bots
+- pvp_elimination_wins
+- pvp_elimination_loot
+
+###### Keys
+- s (ship)
+- p (pilot)
+- c (clan)
