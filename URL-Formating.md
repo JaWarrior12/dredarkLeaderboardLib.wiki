@@ -20,7 +20,7 @@ Example URL: `https://drednot.io/leaderboard/?cat=boss_shield&by=pilot`; This UR
 - ship
 
 ## Archive Format
-Archive URL Layout: https://pub.drednot.io/<SERVER>/<SEASON>_<CATEGORY>_<KEY>.<PAGE>.html
+Archive URL Layout: `https://pub.drednot.io/<SERVER>/<SEASON>_<CATEGORY>_<KEY>.<PAGE>.html`
 
 ###### Categories
 - boss_shield
