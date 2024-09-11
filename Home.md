@@ -1,9 +1,9 @@
-## Welcome to the dredarkLeaderboardLib wiki!
+# Welcome to the dredarkLeaderboardLib wiki!
 
 dredarkLeaderboardLib is a package containing everything necessary to scan the Deep Space Airships (drednot.io) player leaderboards.
 
 
-### Usage
+## Usage
 ```python
 import dredarkLeaderboardLib
 
@@ -19,3 +19,9 @@ print(statistics.fetch_ship("name","artificial") #Fetches the player or clan wit
 print(statistics.fetch_ship("points","500") #Fetches the ship with `points (score)` of `1,000,000`. Points are stored as strings because they include the comma. If searching by points, it will look for a ship with the EXACT amount given
 print(statistics.fetch_ship("rank",1) #Fetches the ship at `rank` `1`
 ```
+
+## Modules
+**Module List:**
+- Basic Module (Leaderboard) - Used for the active leaderboard season.
+- Archive Module (ArchiveLeaderboard) - Used for all archived leaderboard seasons.
+- Legacy Module (LegacyModule) - **!!!DEPRECIATED!!!** Replaced by the Archive Module, was used for the legacy wealth leaderboards.
